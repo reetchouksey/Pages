@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, rgb(250, 121, 121), rgb(250, 250, 95));
+  font-family: Arial, sans-serif;
+}
+.heading {
+  font-size: 30px;
+  margin-top: 20px;
+  margin-left: 40px;
+  justify-items: center;
+  display: center;
+  justify-content: center;
+  
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 30px;
+  perspective: 1000px;
+}
+
+.card {
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  position: relative;
+  transition: transform 0.4s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card .text {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card1 {
+  transform: rotate(-8deg) translateY(-20px);
+  background-color: aqua;
+  height: 250px;
+  width: 350px;
+  border: 2px;
+}
+
+.card2 {
+  transform: rotate(0deg);
+
+  background-color: aquamarine;
+  height: 250px;
+  width: 350px;
+}
+
+.card3 {
+  transform: rotate(8deg) translateY(-20px);
+  background-color: bisque;
+  height: 250px;
+  width: 350px;
+  border: 5px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
